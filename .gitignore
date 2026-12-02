@@ -1,0 +1,15 @@
+*.swp
+.DS_Store
+
+*.egg-info
+.ipynb_checkpoints
+*.pyc
+__pycache__/
+
+bin/
+dist/
+test/
+out/
+
+*.gz
+test.json
