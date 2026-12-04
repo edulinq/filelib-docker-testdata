@@ -35,7 +35,7 @@ function main() {
         rm -rf temp-repo
         git clone "${out_path}" temp-repo
         cd temp-repo
-        cp "${raw_path}"/* .
+        cp -r "${raw_path}"/* .
         git add .
         git commit -m "Initial commit."
         git push "${out_path}"
